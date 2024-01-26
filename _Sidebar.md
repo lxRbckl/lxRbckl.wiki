@@ -1,2 +1,2 @@
 ### [`NPM`](https://www.npmjs.com/package/lxrbckl)
-### example
+### [`PYPI`](https://pypi.org/project/lxrbckl/)
