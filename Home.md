@@ -1,3 +1,3 @@
 ## `Resources`
-[`NPM`](https://www.npmjs.com/package/lxrbckl)
-[`PYPI`](https://pypi.org/project/lxrbckl/)
+[`lxRbckl NPM`](https://www.npmjs.com/package/lxrbckl)
+[`lxRbckl PYPI`](https://pypi.org/project/lxrbckl/)
